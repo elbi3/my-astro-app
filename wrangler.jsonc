@@ -5,6 +5,7 @@
   "compatibility_flags": ["nodejs_compat"],
   "observability": { "enabled": true },
   // no unlocked public addresses
+  "routes": [{ "pattern": "plant-kennel.me", "custom_domain": true }],
   "workers_dev": false,
   "preview_urls": false
 }
