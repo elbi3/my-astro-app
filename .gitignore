@@ -32,3 +32,4 @@ pnpm-debug.log*
 
 notes.md
 src/lib/mockWeatherAPI.js
+shell_scripts.md
