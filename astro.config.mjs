@@ -7,6 +7,6 @@ import icon from "astro-icon";
 export default defineConfig({
   output: "server", //enables SSR     
   site: "https://plant-kennel.me",
-  adapter: cloudflare(),
+  adapter: cloudflare({imageService:"compile"}),
   integrations: [vue(), react(), icon()],
 });

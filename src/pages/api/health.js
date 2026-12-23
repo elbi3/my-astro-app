@@ -1,10 +1,12 @@
 
+import { env } from "cloudflare:workers";
+
 export const prerender = false; //forces SSR
 
 export async function GET() {
-    const API_KEY = import.meta.env.WEATHER_API_KEY;
-    const LAT = import.meta.env.WEATHER_LAT;
-    const LON = import.meta.env.WEATHER_LON;
+    const API_KEY = env.WEATHER_API_KEY;
+    const LAT = env.WEATHER_LAT;
+    const LON = env.WEATHER_LON;
 
 
   const ok = !!API_KEY && !!LAT && !!LON;

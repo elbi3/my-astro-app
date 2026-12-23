@@ -1,10 +1,11 @@
 import { WeatherApiSchema } from "./schema.ts";
 import { transformWeather } from "./transform.ts";
 import { getWeatherFallback } from "./fallback.ts";
+import { env } from "cloudflare:workers";
 
-const WEATHER_API_KEY = import.meta.env.WEATHER_API_KEY;
-const WEATHER_LAT = import.meta.env.WEATHER_LAT;
-const WEATHER_LON =  import.meta.env.WEATHER_LON;
+const WEATHER_API_KEY = env.WEATHER_API_KEY;
+const WEATHER_LAT = env.WEATHER_LAT;
+const WEATHER_LON =  env.WEATHER_LON;
 
 const apiUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${WEATHER_LAT}&lon=${WEATHER_LON}&appid=${WEATHER_API_KEY}`;
 
