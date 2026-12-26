@@ -6,6 +6,11 @@
   "observability": { "enabled": true },
   // no unlocked public addresses
   "routes": [{ "pattern": "plant-kennel.me", "custom_domain": true }],
+  "r2_buckets":[{"binding":"VIDEOS","bucket_name":"dance-videos"}],
   "workers_dev": false,
-  "preview_urls": false
+  "preview_urls": false,
+  "vars": {
+    "TEAM_DOMAIN": "sparkling-snow-fa79.cloudflareaccess.com",
+    "POLICY_AUD": "2d22926a655791459144fbd44fb0bca7fbfa34c4295ddc1aba789f7ae6ccda2f"
+  }
 }
