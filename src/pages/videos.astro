@@ -1,6 +1,13 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import "../assets/styles/style.css"
+import { hasValidAccess } from "../lib/access.ts";
+
+export const prerender = false;
+
+if(!(await hasValidAccess(Astro.request))) {
+    return new Response("Forbidden", {status: 403});
+}
 ---
 
 <BaseLayout>
